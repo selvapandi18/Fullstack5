@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>BMI Calculator</title>
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            margin-top: 80px;
+        }
+        input {
+            padding: 8px;
+            margin: 8px;
+        }
+        button {
+            padding: 8px 15px;
+            background-color: green;
+            color: white;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+
+<h1>BMI Calculator</h1>
+
+<form action="/bmicalculator" method="POST">
+
+    <input type="text" name="name" placeholder="Enter Your Name" required><br>
+
+    <input type="number" name="height" placeholder="Height in cm (e.g., 175)" required>
+
+    <input type="number" step="0.1" name="weight" placeholder="Weight in kg" required><br>
+
+    <button type="submit">Calculate BMI</button>
+
+</form>
+
+</body>
+</html>
